@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+dist/
+.venv/
+dvizhok-mac/engine/mir
+dvizhok-mac/engine/terrain
+dvizhok-mac/data/height.bin
+**/proby/
+**/kadry-*/
+**/gotovo/
+*.wav
+package-lock.json
